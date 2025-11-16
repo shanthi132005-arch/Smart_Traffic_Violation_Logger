@@ -1,0 +1,15 @@
+{% include 'layout.html' %}
+
+<div class="container">
+    <h2 class="title">Violation Details</h2>
+
+    <p><b>Driver:</b> {{ record.driver_name }}</p>
+    <p><b>Vehicle:</b> {{ record.vehicle_number }}</p>
+    <p><b>Location:</b> {{ record.location }}</p>
+    <p><b>Offense:</b> {{ record.offense }}</p>
+    <p><b>Fine:</b> ₹ {{ record.fine_amount }}</p>
+    <p><b>Date:</b> {{ record.date }}</p>
+
+    <h3>QR Code</h3>
+    <img src="/{{ record.qr_code }}" class="qr-code" width="200">
+</div>

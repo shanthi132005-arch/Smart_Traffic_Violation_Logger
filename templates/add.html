@@ -1,0 +1,14 @@
+{% include 'layout.html' %}
+
+<div class="container">
+    <h2 class="title">Add Traffic Violation</h2>
+
+    <form method="POST" id="violationForm">
+        <input type="text" name="driver_name" placeholder="Driver Name" required>
+        <input type="text" name="vehicle_number" placeholder="Vehicle Number" required>
+        <input type="text" name="location" placeholder="Location" required>
+        <input type="text" name="offense" placeholder="Offense" required>
+        <input type="number" name="fine_amount" placeholder="Fine Amount (₹)" required>
+        <button type="submit" class="submit-btn">Save Violation</button>
+    </form>
+</div>

@@ -1,0 +1,159 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #f1f3f6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 95%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+    text-align: center;
+    color: #333;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn, button {
+    padding: 10px 18px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.add-btn {
+    background: #9000ff;
+    color: #fff;
+    margin: 20px auto;
+    display: block;
+}
+
+.add-btn:hover {
+    background: #640b9b;
+}
+
+.view-btn {
+    background: #28a745;
+    color: #fff;
+}
+
+.view-btn:hover {
+    background: #1e7e34;
+}
+
+.del-btn {
+    background: #dc3545;
+    color: #fff;
+}
+
+.del-btn:hover {
+    background: #a71d2a;
+}
+
+/* Table */
+.table-wrapper {
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.styled-table th, .styled-table td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.styled-table th {
+    background-color: #9000ff;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.styled-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.styled-table tr:hover {
+    background-color: #e2f0ff;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input {
+    padding: 12px 15px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #9000ff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+button.submit-btn {
+    background: #9000ff;
+    color: white;
+    margin-top: 10px;
+}
+
+button.submit-btn:hover {
+    background: #640b9b;
+}
+
+/* View page QR code */
+img.qr-code {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    .styled-table th, .styled-table td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    input, button {
+        font-size: 14px;
+    }
+}
